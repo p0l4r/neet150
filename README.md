@@ -1,5 +1,4 @@
 # neet150
-I refuse to become dumb.
-This is my attempt to reclaim my brain.
+This repository contains my submissions for neetcode problems.
+I refuse to become dumb !
 Say no to brainrot !
-Neetcode 150
